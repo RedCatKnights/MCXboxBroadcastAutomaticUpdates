@@ -6,9 +6,14 @@ Spigot, Paper, BungeeCord, Velocity
 Supported Servers and Proxies are those that I have confirmed to be working.
 
 ---
-## Configuration (en_us)
-The language file is located in the `_Latest build_/language` directory within the project; the `en_us` language file is there.  
-The default build language is Japanese, so please replace it manually.
+> ⚠️ **[Important Notice]**
+> This code was created and tested for my own personal environment. Regarding future updates, bug reports, and fix requests, **I may or may not address them when I feel like it** (essentially unmaintained). This is released "as-is" primarily as a personal "memo / backup" or for anyone looking for a similar lightweight solution, so please keep that in mind before using.
+---
+## 🤖 Note on Development
+The code for this plugin was created with the support of AI (Gemini). While I have basic programming knowledge, writing code completely from scratch is difficult, so I am very grateful for the AI's assistance.
+
+---
+## config.yml (en_us)
 ```yaml
 # ==============================================================================
 # MCXboxBroadcastAutoUpdate Configuration File
@@ -52,7 +57,7 @@ restart-settings:
   custom-shutdown-command: "stop"
 ``` 
 ---
-## Language (en_us)
+## language.yml (en_us)
 ```yaml
 prefix: "§8[§bMCXboxBroadcastAutoUpdate§8] "
 
@@ -75,20 +80,3 @@ messages:
   default-copy-failed: "%prefix%§cFailed to copy default file: %resource%"
 ```
 ---
-
-## ! ! Important Notes ! !
-- Please note that this code was created and modified with the assistance of the AI, Gemini.
-- I have basic programming knowledge, but I am unable to develop code entirely from scratch, so I am very grateful for Gemini's help.
-- Please be aware that this code has not been tested in any environment other than my own.
-
----
-
-## Future Updates & Maintenance
-- Future updates and maintenance for this code are not guaranteed.
-- If the plugin stops working due to future updates, it may not be fixed.
-- Bug reports are not actively supported, but I might look into them if time permits or if I feel like it.
-- This code is published primarily as a personal note/backup, and for anyone who might be looking for something similar.
-
----
-
-  
