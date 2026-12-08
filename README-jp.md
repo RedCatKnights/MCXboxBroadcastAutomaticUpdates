@@ -16,7 +16,7 @@ Spigot、Paper、BungeeCord、Velocity
 本プラグインのコード作成にあたっては、AI（Gemini）のサポートを受けています。私自身に簡単なプログラミングの知識はあるものの、ゼロからのコーディングは困難なため、AIの協力に感謝しています。
 
 ---
-## 設定（ja_jp）
+## config.yml（ja_jp）
 ```yaml
 # ==============================================================================
 # MCXboxBroadcastAutoUpdate 設定ファイル
@@ -60,7 +60,7 @@ restart-settings:
   custom-shutdown-command: "stop"
 ```
 ---
-## 言語（ja_jp）
+## language.yml（ja_jp）
 ```yaml
 prefix: "§8[§bMCXboxBroadcastAutoUpdate§8] "
 
